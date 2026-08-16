@@ -1,0 +1,275 @@
+# ⚡ Quick Start: Windows Users (5 Minutes)
+
+**Just follow these 9 steps exactly!**
+
+---
+
+## 🎯 Your Goal
+Push your electricity tracker app to GitHub so everyone can see and use it!
+
+---
+
+## 📋 What You'll Do
+
+1. Create GitHub account ✓
+2. Create GitHub repository ✓
+3. Install Git ✓
+4. Configure Git ✓
+5. Clone (download) your repository ✓
+6. Copy your 10 files ✓
+7. Add files to Git ✓
+8. Commit (save) files ✓
+9. Push (upload) to GitHub ✓
+
+---
+
+## 🚀 STEP BY STEP
+
+### Step 1: Create GitHub Account (2 min)
+- Go to: https://github.com
+- Click "Sign up"
+- Enter email, password, username
+- Verify email
+- Done! ✓
+
+### Step 2: Create Repository (1 min)
+- On GitHub.com, click "+" → "New repository"
+- Name: `power-consumption-tracker`
+- Select "Public"
+- Click "Create repository"
+- Copy the URL it shows
+- Done! ✓
+
+### Step 3: Install Git (2 min)
+- Go to: https://git-scm.com/download/win
+- Download (EXE file)
+- Run the installer
+- Click "Next" through everything
+- Click "Install"
+- Done! ✓
+
+### Step 4: Open Terminal & Configure Git (1 min)
+**Open Command Prompt:**
+- Press: Windows + R
+- Type: `cmd`
+- Press: Enter
+
+**Copy & paste these (one at a time):**
+
+```bash
+git config --global user.name "Your Name"
+```
+
+```bash
+git config --global user.email "your.email@gmail.com"
+```
+
+Replace with your actual name and email.
+
+Done! ✓
+
+### Step 5: Navigate to Your Location (1 min)
+
+**Still in Command Prompt, type:**
+
+```bash
+cd Desktop
+```
+
+Or if you prefer Documents:
+```bash
+cd Documents
+```
+
+Done! ✓
+
+### Step 6: Clone Repository (1 min)
+
+**Replace YOUR-USERNAME with your GitHub username, then paste:**
+
+```bash
+git clone https://github.com/YOUR-USERNAME/power-consumption-tracker.git
+```
+
+Example if username is "gokul123":
+```bash
+git clone https://github.com/gokul123/power-consumption-tracker.git
+```
+
+**Then type:**
+```bash
+cd power-consumption-tracker
+```
+
+Done! ✓
+
+### Step 7: Copy Your 10 Files (1 min)
+
+**Open File Explorer (Windows + E):**
+1. Navigate to where you just cloned (Desktop or Documents)
+2. You should see a folder: `power-consumption-tracker`
+3. Open it
+4. This folder is EMPTY (that's normal)
+5. Copy your 10 files here:
+   - index.html
+   - ElectricityTracker.jsx
+   - README.md
+   - SETUP.md
+   - FEATURES.md
+   - package.json
+   - .gitignore
+   - LICENSE
+   - tailwind.config.js
+   - example-data.json
+
+Done! ✓
+
+### Step 8: Add Files to Git (30 sec)
+
+**Back in Command Prompt, type:**
+
+```bash
+git add .
+```
+
+(The dot means "add all files")
+
+Done! ✓
+
+### Step 9: Commit & Push (1 min)
+
+**Type this:**
+
+```bash
+git commit -m "Initial commit: Add electricity tracker application"
+```
+
+**Then type this:**
+
+```bash
+git push origin main
+```
+
+You might see a login screen. Sign in with your GitHub account.
+
+Done! ✓
+
+---
+
+## ✅ Verify It Worked
+
+1. Go to: https://github.com/YOUR-USERNAME/power-consumption-tracker
+2. You should see all 10 files!
+3. Your app is now on GitHub! 🎉
+
+---
+
+## 🌐 Make It Live (Bonus: 1 min)
+
+**To get a live link everyone can use:**
+
+1. Go to your GitHub repo page
+2. Click "Settings" (top right)
+3. Scroll left menu → Click "Pages"
+4. Select: Branch = "main" | Folder = "/ (root)"
+5. Click "Save"
+6. Wait 1-2 minutes
+7. Copy this link:
+   ```
+   https://YOUR-USERNAME.github.io/power-consumption-tracker/
+   ```
+8. Open it in browser - **Your app is live!** ⚡
+
+---
+
+## 🆘 Troubleshooting
+
+### "git command not found"
+- Git isn't installed. Do Step 3 again.
+
+### "Permission denied"
+- Run Command Prompt as Administrator:
+  - Right-click Command Prompt icon
+  - Select "Run as administrator"
+
+### "fatal: not a git repository"
+- You're not in the right folder.
+- Type: `cd power-consumption-tracker`
+
+### "Can't find your files"
+- Did you copy them to the folder?
+- Open File Explorer → Desktop → power-consumption-tracker
+- Files should be there
+
+### "Git push says 'rejected'"
+- This usually means a file conflict.
+- Ask: Do I have an existing .git folder?
+- If yes: Delete it and start over.
+
+---
+
+## 🎓 Cheat Sheet
+
+```bash
+# Check Git installed
+git --version
+
+# Configure (first time only)
+git config --global user.name "Your Name"
+git config --global user.email "your.email@gmail.com"
+
+# Navigate
+cd Desktop
+cd ..
+cd power-consumption-tracker
+
+# Clone
+git clone https://github.com/YOUR-USERNAME/power-consumption-tracker.git
+
+# Add files
+git add .
+
+# Commit
+git commit -m "Your message here"
+
+# Push
+git push origin main
+
+# Check status
+git status
+
+# See history
+git log --oneline
+```
+
+---
+
+## 📚 Next Steps
+
+1. ✓ You have a GitHub repository
+2. ✓ Your code is safely backed up
+3. ✓ You can share a link with others
+4. ✓ You have version control (track changes)
+5. Future: Deploy to GitHub Pages for live demo
+
+---
+
+## 🎉 Congratulations!
+
+You've successfully created a GitHub repository and pushed your electricity tracker app!
+
+**Share your link:**
+```
+https://github.com/YOUR-USERNAME/power-consumption-tracker
+```
+
+**Or your live demo:**
+```
+https://YOUR-USERNAME.github.io/power-consumption-tracker/
+```
+
+---
+
+**Need help?** Check WINDOWS_COMMANDS_GUIDE.md for detailed explanations of each command.
+
+Good luck! ⚡📊
